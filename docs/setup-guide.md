@@ -229,3 +229,21 @@ Topics to be covered:
 * Key Pair
 * IAM Role
 * Secure access strategy
+
+
+
+# Phase 3 – EC2 Deployment
+
+## Web Server
+
+- Ubuntu Server
+- Public Subnet
+- Public IP Enabled
+- Security Group: web-sg
+
+## Database Server
+
+- Ubuntu Server
+- Private Subnet
+- Public IP Disabled
+- Security Group: db-sg
