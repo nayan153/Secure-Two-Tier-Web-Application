@@ -24,3 +24,26 @@ This project demonstrates how to deploy a secure two-tier web application on AWS
 - [ ] Phase 6 – Application Connectivity
 - [ ] Phase 7 – Security Hardening
 - [ ] Phase 8 – Testing & Validation
+
+## Phase 1 – Network Infrastructure
+
+### Objectives
+
+- Created a custom Amazon VPC.
+- Configured public and private subnets.
+- Attached an Internet Gateway.
+- Configured separate public and private route tables.
+- Associated each subnet with the correct route table.
+
+### AWS Services Used
+
+- Amazon VPC
+- Subnets
+- Internet Gateway
+- Route Tables
+
+### Network Design
+
+- VPC: `10.0.0.0/16`
+- Public Subnet: `10.0.1.0/24`
+- Private Subnet: `10.0.2.0/24`
