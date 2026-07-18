@@ -147,9 +147,9 @@ SHOW TABLES;
 ```sql
 INSERT INTO students(name, course)
 VALUES
-('Ranjit Kumar','Cloud Computing'),
-('John Doe','AWS'),
-('Alice','Linux');
+('Nayan Kumar Ray','Cloud Computing'),
+('Abdul Wasim','AWS'),
+('Ram','Linux');
 ```
 
 Verify:
