@@ -23,16 +23,16 @@
   <img src="architecture/aws-architecture.png" alt="Project Architecture" width="100%">
 </p>
 
-<p align="center">
-  <img src="architecture/architecture.png" alt="Project Architecture" width="100%">
-</p>
 
 
 ---
 
 # 🔄 Project Workflow
 
-Flow Diagram
+<p align="center">
+  <img src="architecture/architecture.png" alt="Project Architecture" width="100%">
+</p>
+
 
 ---
 
