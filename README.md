@@ -1,10 +1,12 @@
 # 🛡️ Secure Two-Tier Web Application on AWS
+<p align="center">
+  <img src="assets/logo.png" width="150" alt="Project Logo">
+</p>
 
-Banner Image
+<p align="center">
+  <img src="assets/banner.png" alt="Cloud Infrastructure Monitoring and Self-Healing Platform">
+</p>
 
-Project Logo
-
-Badges
 
 ## 📖 Project Overview
 
@@ -16,9 +18,15 @@ Badges
 
 # 🏗️ AWS Architecture
 
-Architecture Diagram
 
-Architecture Explanation
+<p align="center">
+  <img src="architecture/aws-architecture.png" alt="Project Architecture" width="100%">
+</p>
+
+<p align="center">
+  <img src="architecture/architecture.png" alt="Project Architecture" width="100%">
+</p>
+
 
 ---
 
