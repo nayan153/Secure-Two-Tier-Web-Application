@@ -1,120 +1,207 @@
-# Secure Two-Tier Web Application on AWS
+# 🛡️ Secure Two-Tier Web Application on AWS
 
-## Project Overview
+Banner Image
 
-This project demonstrates how to deploy a secure two-tier web application on AWS using a public web server and a private database server. The infrastructure follows AWS networking and security best practices.
+Project Logo
 
-## Technologies Used
+Badges
 
-- Amazon VPC
-- Amazon EC2
-- Apache
-- MySQL
-- Security Groups
-- Route Tables
+## 📖 Project Overview
 
-## Project Status
+## 🎯 Project Goals
 
-- [x] Phase 0 – Planning & Repository Setup
-- [ ] Phase 1 – Network Infrastructure
-- [ ] Phase 2 – Security Configuration
-- [ ] Phase 3 – EC2 Deployment
-- [ ] Phase 4 – Web Server Setup
-- [ ] Phase 5 – Database Setup
-- [ ] Phase 6 – Application Connectivity
-- [ ] Phase 7 – Security Hardening
-- [ ] Phase 8 – Testing & Validation
+## ✨ Features
 
-## Phase 1 – Network Infrastructure
+---
 
-### Objectives
+# 🏗️ AWS Architecture
 
-- Created a custom Amazon VPC.
-- Configured public and private subnets.
-- Attached an Internet Gateway.
-- Configured separate public and private route tables.
-- Associated each subnet with the correct route table.
+Architecture Diagram
 
-### AWS Services Used
+Architecture Explanation
 
-- Amazon VPC
-- Subnets
+---
+
+# 🔄 Project Workflow
+
+Flow Diagram
+
+---
+
+# ☁️ AWS Services Used
+
+| Service | Purpose |
+
+---
+
+# 🛠️ Technology Stack
+
+| Category | Technology |
+
+---
+
+# 📊 Project Summary
+
+| Item | Details |
+
+---
+
+# 📁 Repository Structure
+
+Folder Tree
+
+---
+
+# 🌐 Network Architecture
+
+- VPC
+- Public Subnet
+- Private Subnet
 - Internet Gateway
+- NAT Gateway
 - Route Tables
 
-### Network Design
+---
 
-- VPC: `10.0.0.0/16`
-- Public Subnet: `10.0.1.0/24`
-- Private Subnet: `10.0.2.0/24`
+# 🔐 Security Implementation
 
-## Phase 3 – EC2 Deployment
+- Security Groups
+- UFW Firewall
+- SSH Key Authentication
+- Root Login Disabled
+- Password Authentication Disabled
+- Fail2Ban
+- Automatic Updates
 
-### Completed
+---
 
-- Launched Web Server EC2
-- Launched Database EC2
-- Configured networking
-- Configured Security Groups
-- Verified SSH connectivity
+# 🚀 Deployment Steps
 
-## Phase 3.5 – NAT Gateway Configuration
+1. Create VPC
+2. Configure Networking
+3. Launch EC2 Instances
+4. Configure Apache & PHP
+5. Configure MySQL
+6. Connect Application
+7. Harden Security
+8. Test Application
 
-### Completed
+---
 
-- Allocated an Elastic IP
-- Created a NAT Gateway in the public subnet
-- Updated the private route table
-- Enabled outbound Internet access for private instances
+# 📷 Project Screenshots
 
-### Why NAT Gateway?
+## AWS Infrastructure
 
-The NAT Gateway allows instances in the private subnet to download updates and install packages without exposing them to inbound Internet traffic.
+| VPC | EC2 |
+|-----|-----|
 
+| Route Tables | Security Groups |
 
-## Phase 4 – Web Server Configuration
+## Application
 
-### Completed
+| Home Page |
 
-- Connected to the EC2 instance using SSH
-- Updated Ubuntu packages
-- Installed Apache HTTP Server
-- Installed PHP
-- Verified Apache service
-- Tested PHP configuration
-- Deployed a custom homepage
+| Database Connection |
 
-## Phase 5 – Database Server Configuration
+---
 
-### Completed
+# 📚 Documentation
 
-- Connected to the private database server through the web server.
-- Installed MySQL Server.
-- Secured the MySQL installation.
-- Created the application database.
-- Created a dedicated database user.
-- Configured MySQL to accept connections from the web server.
+| Document | Description |
 
-## Phase 6 – Web and Database Connectivity
+- setup-guide.md
+- security.md
+- ec2-deployment.md
+- nat-gateway.md
+- web-server.md
+- database-server.md
+- application-connectivity.md
+- security-hardening.md
+- testing.md
+- troubleshooting.md
 
-### Completed
+---
 
-- Installed MySQL client on the web server.
-- Verified connectivity to the database server.
-- Created the application database table.
-- Inserted sample records.
-- Developed a PHP application that connects to MySQL.
-- Displayed database records through the web application.
+# ⚠️ Challenges Faced
 
+- SSH connectivity issues
+- MySQL remote connection
+- NAT Gateway routing
+- Security Group configuration
+- PHP–MySQL connection
 
-## Phase 7 – Security Hardening
+---
 
-### Completed
+# 📈 Future Improvements
 
-- Configured UFW firewall on both servers.
-- Restricted MySQL access at the host firewall level.
-- Disabled SSH password authentication.
-- Disabled direct root SSH login.
-- Installed and configured Fail2Ban.
-- Enabled unattended security updates.
-- Verified active network services.
+- Application Load Balancer
+- Amazon RDS
+- Auto Scaling Group
+- Multi-AZ deployment
+- HTTPS with SSL
+- CloudWatch Monitoring
+- Terraform Automation
+- CI/CD Pipeline
+
+---
+
+# 📊 Project Outcome
+
+- Successfully deployed a secure two-tier application.
+- Connected Apache/PHP with a private MySQL server.
+- Implemented AWS networking best practices.
+- Applied multiple security layers.
+- Documented the complete deployment process.
+
+---
+
+# 🎓 What I Learned
+
+- Amazon VPC
+- EC2
+- Internet Gateway
+- NAT Gateway
+- Route Tables
+- Security Groups
+- Apache
+- PHP
+- MySQL
+- Linux Administration
+- SSH
+- UFW
+- Fail2Ban
+- Git & GitHub
+
+---
+
+# 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome.
+
+---
+
+# 📄 License
+
+Licensed under the MIT License.
+
+---
+
+# 💡 Why I Built This Project
+
+I built this project to gain hands-on experience with AWS networking, Linux server administration, and secure web application deployment. Instead of only learning theory, I wanted to deploy a complete two-tier architecture using industry best practices and understand how networking, security, and application components work together in a real cloud environment.
+
+---
+
+# 👨‍💻 Author
+
+**Nayan Kumar Ray**
+
+B.Tech Computer Science Engineering Student
+
+Aspiring DevOps & Cloud Engineer
+
+GitHub: https://github.com/nayan153
+
+LinkedIn: https://www.linkedin.com/in/nayan-kumar-ray-368b89297/
+
+If you found this project helpful, consider giving it a ⭐ on GitHub.
