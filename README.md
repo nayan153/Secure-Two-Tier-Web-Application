@@ -237,6 +237,41 @@ HTML Response
 User
 ```
 
+## 📷 Project Screenshots
+
+### ☁️ AWS Infrastructure
+
+| VPC                                   | Public Subnets                      |
+| ------------------------------------- | --------------------------------------------- |
+| ![](screenshots/phase-1-network/01-vpc-created.png) | ![](screenshots/phase-1-network/02-public-subnet.png) |
+
+| Private Subne                                    | Security Groups                               |
+| -------------------------------------------------- | --------------------------------------------- |
+| ![](screenshots/phase-1-network/03-private-subnet.png) | ![](screenshots/phase-2-security/01-web-security-group.png) |
+
+| Internet Gateway                          | NAT Gateway                          |
+| ----------------------------------------- | ------------------------------------ |
+| ![](screenshots/phase-1-network/04-internet-gateway.png) | ![](screenshots/phase-3.5-nat/02-nat-gateway.png) |
+
+| Web EC2 Instances                             |  DB EC2 Instances                           |
+| ----------------------------------------- | ------------------------------------ |
+| ![](screenshots/phase-3-ec2/01-web-instance-created.png)| ![](screenshots/phase-3-ec2/02-db-instance-created.png) |
+
+
+---
+
+### 🖥️ Server Configuration
+
+| Apache Service                                    | MySQL Service                                    |
+| ------------------------------------------------- | ------------------------------------------------ |
+| ![](screenshots/phase-4-web-server/03-apache-running.png) | ![](screenshots/phase-5-database/04-mysql-service.png) |
+
+| UFW Firewall                                    | Fail2Ban                                    |
+| ----------------------------------------------- | ------------------------------------------- |
+| ![](screenshots/phase-7-hardening/02-web-ufw-status.png) | ![](screenshots/phase-7-hardening/06-fail2ban-running.png) |
+
+
+
 
 ## 📚 Documentation
 
@@ -312,13 +347,16 @@ Each document explains the implementation steps, commands used, screenshots, and
 
 # 🤝 Contributing
 
-Contributions, suggestions, and improvements are welcome.
+
+Suggestions and improvements are always welcome.
+
+If you find a bug or have an idea to improve the project, feel free to open an issue or submit a pull request.
 
 ---
 
 # 📄 License
+This project is licensed under the MIT License.
 
-Licensed under the MIT License.
 
 ---
 
